@@ -34,7 +34,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.0.0"
+    "fast-xml-parser": "^5.12.2"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.0.1",
