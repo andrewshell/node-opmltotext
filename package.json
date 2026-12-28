@@ -1,6 +1,6 @@
 {
   "name": "opmltotext",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Parses OPML and returns text.",
   "keywords": [
     "opml",
